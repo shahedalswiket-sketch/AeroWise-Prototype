@@ -16,7 +16,7 @@ V.form=()=>{const f=st.form,e=st.err,T=t();const hasErr=Object.keys(e).length;
    <div class="field ${e.fn?'bad':''}">${ic('hash')}<input id="fn" dir="ltr" style="text-align:${ar()?'right':'left'}" autocomplete="off" autocapitalize="characters" placeholder="${esc(T.fnPh)}" value="${esc(f.fn)}"><span id="fnok" style="color:var(--good);display:${validFn(f.fn)?'flex':'none'}">${ic('check')}</span></div>
    <div class="msg ${e.fn?'bad':''}">${e.fn?ic('alert')+T.eFn:T.fnHint}</div>
    <label class="lbl" for="dt">${T.date} <em>*</em></label>
-   <div class="field ${e.date?'bad':''}">${ic('cal')}<input id="dt" type="date" min="${today()}" value="${esc(f.date)}"></div>
+   <div class="field dfield ${e.date?'bad':''}">${ic('cal')}<input id="dt" type="date" required min="${today()}" value="${esc(f.date)}">${f.date?'':`<span class="dph">${ar()?'اختر التاريخ':'Choose a date'}</span>`}</div>
    ${e.date?`<div class="msg bad">${ic('alert')}${T.eDate}</div>`:''}
    <div class="row small muted" style="margin:20px 0 0;gap:8px"><span style="flex:1;border-top:1px solid var(--line)"></span>${T.opt}<span style="flex:1;border-top:1px solid var(--line)"></span></div>
    <label class="lbl" for="bd">${T.budget} <span class="opt-l">(${T.sar})</span></label>
@@ -27,6 +27,7 @@ V.form=()=>{const f=st.form,e=st.err,T=t();const hasErr=Object.keys(e).length;
    bind:()=>{
      const fn=$('fn'),dt=$('dt'),bd=$('bd');
      fn.oninput=()=>{st.form.fn=fn.value.toUpperCase();const p=fn.selectionStart;fn.value=st.form.fn;fn.setSelectionRange(p,p);$('fnok').style.display=validFn(fn.value)?'flex':'none';if(st.err.fn&&validFn(fn.value)){delete st.err.fn}};
+     dt.onclick=()=>{try{dt.showPicker()}catch(err){}};
      dt.onchange=()=>{st.form.date=dt.value;if(dt.value)delete st.err.date;render(0,true)};
      bd.oninput=()=>{bd.value=bd.value.replace(/[^\d]/g,'').slice(0,6);st.form.budget=bd.value};
      fn.onkeydown=ev=>{if(ev.key==='Enter')run('predict')};
