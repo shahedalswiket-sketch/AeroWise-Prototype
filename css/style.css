@@ -56,9 +56,9 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #5215
 .hdr .tt span{font-size:12.5px;color:var(--mute)}
 .ib{width:40px;height:40px;border-radius:13px;border:1px solid var(--line);background:var(--sf);display:grid;place-items:center;cursor:pointer;flex:none;padding:0}
 .ib svg{width:20px;height:20px}
-.lang{height:34px;min-width:44px;padding:0 10px;border-radius:17px;border:1px solid var(--line);background:var(--sf);...}
-.tg{width:34px;height:34px;border-radius:17px;border:1px solid var(--line);background:var(--sf);...}
-.ctrl{display:flex;gap:6px;align-items:center}
+.lang{height:34px;min-width:44px;padding:0 10px;border-radius:17px;border:1px solid var(--line);background:var(--sf);font-weight:700;font-size:13px;cursor:pointer}
+.tg{width:34px;height:34px;border-radius:17px;border:1px solid var(--line);background:var(--sf);display:grid;place-items:center;cursor:pointer;padding:0}
+.tg svg{width:20px;height:20px}
 .ctrl{display:flex;gap:6px;align-items:center}
 .body{flex:1;overflow:auto;padding:4px 18px 18px;scrollbar-width:none}
 .body::-webkit-scrollbar{display:none}
