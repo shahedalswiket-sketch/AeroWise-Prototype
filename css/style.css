@@ -91,6 +91,10 @@ svg.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;str
 .field:focus-within{border-color:var(--acct)}
 .field.bad{border-color:var(--err)}
 .field .chev{color:var(--mute);width:18px;height:18px}
+.dfield{position:relative;cursor:pointer}
+.dfield input::-webkit-calendar-picker-indicator{display:none}
+.dfield input:invalid::-webkit-datetime-edit{color:transparent}
+.dph{position:absolute;inset-inline-start:44px;color:var(--mute);opacity:.8;font-size:16px;pointer-events:none}
 .msg{font-size:12.5px;color:var(--mute);margin-top:5px}
 .msg.bad{color:var(--err);display:flex;gap:5px;align-items:center}
 .msg.bad svg.ic{width:15px;height:15px}
