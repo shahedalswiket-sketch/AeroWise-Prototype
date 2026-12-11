@@ -93,7 +93,7 @@ svg.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;str
 .field .chev{color:var(--mute);width:18px;height:18px}
 .dfield{position:relative;cursor:pointer}
 .dfield input::-webkit-calendar-picker-indicator{display:none}
-.dfield input:invalid::-webkit-datetime-edit{color:transparent}
+.dfield input:invalid::-webkit-datetime-edit{opacity:0}
 .dph{position:absolute;inset-inline-start:44px;color:var(--mute);opacity:.8;font-size:16px;pointer-events:none}
 .msg{font-size:12.5px;color:var(--mute);margin-top:5px}
 .msg.bad{color:var(--err);display:flex;gap:5px;align-items:center}
@@ -189,6 +189,8 @@ h2.t{font-size:26px;line-height:1.2;margin:0 0 8px;text-wrap:balance}
 .dur b{font-size:22px;display:block;line-height:1.2}
 .dur span{font-size:12.5px;opacity:.85}
 .star{position:absolute;width:70px;height:70px;opacity:.16;top:-8px;inset-inline-end:-8px;fill:#EFE9E7}
+.rv{transition:opacity .4s ease,transform .4s ease}
+.rv.hide{opacity:0;transform:translateY(8px)}
 
 /* lists */
 .fl .times{display:flex;align-items:center;gap:10px;margin-top:12px;padding:11px 12px;border-radius:15px;background:var(--sf2);direction:ltr}
