@@ -1,8 +1,8 @@
 const AIR=[
- {c:'SV',en:'Saudia',ar:'الخطوط السعودية',col:'#0E6B4F',url:'https://www.saudia.com'},
- {c:'XY',en:'flynas',ar:'طيران ناس',col:'#00A6A6',url:'https://www.flynas.com'},
- {c:'F3',en:'flyadeal',ar:'طيران أديل',col:'#7AA62B',url:'https://www.flyadeal.com'},
- {c:'RX',en:'Riyadh Air',ar:'طيران الرياض',col:'#52154E',url:'https://www.riyadhair.com'}
+ {c:'SV',logo:'images/airlines/saudia.png',en:'Saudia',ar:'الخطوط السعودية',col:'#0E6B4F',url:'https://www.saudia.com'},
+ {c:'XY',logo:'images/airlines/flynas.png',en:'flynas',ar:'طيران ناس',col:'#00A6A6',url:'https://www.flynas.com'},
+ {c:'F3',logo:'images/airlines/flyadeal.png',en:'flyadeal',ar:'طيران أديل',col:'#7AA62B',url:'https://www.flyadeal.com'},
+ {c:'RX',logo:'images/airlines/riyadhair.png',en:'Riyadh Air',ar:'طيران الرياض',col:'#52154E',url:'https://www.riyadhair.com'}
 ];
 const ROUTES=[['RUH','JED'],['RUH','DMM'],['JED','MED'],['DMM','AHB'],['RUH','TUU']];
 const CITY={RUH:{en:'Riyadh',ar:'الرياض'},JED:{en:'Jeddah',ar:'جدة'},DMM:{en:'Dammam',ar:'الدمام'},MED:{en:'Madinah',ar:'المدينة'},AHB:{en:'Abha',ar:'أبها'},TUU:{en:'Tabuk',ar:'تبوك'}};
