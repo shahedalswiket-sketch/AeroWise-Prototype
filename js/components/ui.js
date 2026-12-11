@@ -5,7 +5,7 @@ function header(o={}){
   const back=o.back!==false&&st.stack.length?`<button class="ib" data-a="back" aria-label="back">${ic('back','flip')}</button>`:'';
   return `<div class="hdr">${back}<div class="tt">${o.title?`<b>${esc(o.title)}</b>`:''}${o.sub?`<span>${esc(o.sub)}</span>`:''}</div><div class="ctrl">${o.extra||''}<button class="lang" data-a="lang" aria-label="language">${ar()?'EN':'ع'}</button><button class="tg" data-a="theme" aria-label="theme">${ic(st.theme==='dark'?'sun':'moon')}</button></div></div>`;
 }
-const badge=a=>`<span class="bdg" style="background:${AIR[a].col}">${AIR[a].c}</span>`;
+const badge=a=>{const A=AIR[a];return A.logo?`<span class="bdg logo"><img src="${A.logo}" alt="${esc(A.en)}" onerror="const b=this.parentNode;b.classList.remove('logo');b.style.background='${A.col}';b.textContent='${A.c}'"></span>`:`<span class="bdg" style="background:${A.col}">${A.c}</span>`};
 const route=r=>`${city(r[0])} ${t().arrow} ${city(r[1])}`;
 const tripLine=()=>{const r=st.res?st.res.route:ROUTES[0];const parts=[route(r),t().classes[st.form.cls]];if(st.form.budget)parts.push((ar()?'حتى ':'≤ ')+money(st.form.budget));return parts.join(' • ')};
 
