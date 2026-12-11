@@ -29,3 +29,4 @@ V.result=()=>{const r=st.res,T=t(),a=st.form.air;
        if(x<1)requestAnimationFrame(step);else rv.forEach((el,i)=>setTimeout(()=>el.classList.remove('hide'),i*150))};
      requestAnimationFrame(step);
    }}};
+ 
